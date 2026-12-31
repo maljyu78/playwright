@@ -14,23 +14,7 @@
 - 테스트 중 발견한 결함은 GitHub Issues 탭에 등록 및 자동화 테스트 케이스 추가
 
 [주요 파일 구조]
-
-data
-- test-data.ts
-
-pages
-- components
-  - header.ts
-- base.ts
-- cart.ts
-- checkout.ts
-- complete.ts
-- login.ts
-- overview.ts
-- product.ts
-
-tests
-- cartPageTest.spec.ts
-- checkoutPageTest.spec.ts
-- loginPageTest.spec.ts
-- productPageTest.spec.ts
+- data/           # 테스트 데이터 및 입력값 관리
+- pages/          # POM 기반 페이지 별 UI 요소, 액션 및 기능 관리
+  - components/ # 여러 페이지에서 재사용하는 공통 UI 컴포넌트
+- tests/          # 테스트 시나리오 실행 및 검증 로직 관리
